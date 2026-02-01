@@ -1,0 +1,27 @@
+{
+  "name": "ddd-typescript",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dahoho/ddd-typescript.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/dahoho/ddd-typescript/issues"
+  },
+  "homepage": "https://github.com/dahoho/ddd-typescript#readme",
+  "description": "",
+  "devDependencies": {
+    "@types/node": "^22.19.7",
+    "ts-node": "^10.9.2",
+    "tsconfig-paths": "^4.2.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
+  }
+}
